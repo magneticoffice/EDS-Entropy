@@ -1,6 +1,6 @@
 # EDS Elemental Mixing & Configurational Entropy Analyzer
 
-**EDS Elemental Mixing & Configurational Entropy Analyzer v3.0** · Elemental mixing and configurational entropy from EDS maps.
+**EDS Elemental Mixing & Configurational Entropy Analyzer v3.1** · Elemental mixing and configurational entropy from EDS maps.
 
 ## Quick start
 
